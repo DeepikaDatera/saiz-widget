@@ -87,7 +87,7 @@ export function WelcomeView({ onShowInfo }: { onShowInfo: () => void }) {
                 <button
                     onClick={onShowInfo}
                     className={`text-xs underline mb-4
-            ${isDark ? "text-gray-500" : "text-gray-400"}`}
+            ${isDark ? "text-gray-500" : "text-gray-400"} cursor-pointer`}
                 >
                     How does this work?
                 </button>
@@ -96,7 +96,7 @@ export function WelcomeView({ onShowInfo }: { onShowInfo: () => void }) {
                 <button
                     onClick={() => dispatch(setScreen(2))}
                     className={`w-full py-3 text-sm rounded-full font-medium
-            ${isDark ? "bg-white text-black" : "bg-black text-white"}`}
+            ${isDark ? "bg-white text-black" : "bg-black text-white"} cursor-pointer`}
                 >
                     Get your size recommendation
                 </button>

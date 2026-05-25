@@ -14,7 +14,7 @@ function WidgetContent() {
 
   if (loading) {
     return (
-      <p className="text-xs text-gray-400 p-2">
+      <p className="text-xs text-gray-400 p-2 text-center">
         Loading...
       </p>
     );
@@ -22,7 +22,7 @@ function WidgetContent() {
 
   if (error) {
     return (
-      <p className="text-xs text-red-400 p-2">
+      <p className="text-xs text-red-400 p-2 text-center">
         Unable to load product.
       </p>
     );
@@ -30,23 +30,23 @@ function WidgetContent() {
 
   if (!isActive) {
     return (
-      <p className="text-xs text-gray-400 p-2">
+      <p className="text-xs text-gray-400 p-2 text-center">
         Size recommendation is not available for this product.
       </p>
     );
   }
 
   return (
-    <>
+    <div className="flex justify-center">
       <button
         onClick={() => dispatch(openModal())}
-        className="text-xs underline text-gray-600 hover:text-black transition-colors"
+        className="text-lg underline font-bold cursor-pointer text-gray-600 hover:text-black "
       >
         Find my size
       </button>
 
       <WidgetModal brandCode={config.brandCode} />
-    </>
+    </div>
   );
 }
 

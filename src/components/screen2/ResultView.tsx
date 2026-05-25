@@ -34,7 +34,7 @@ export function ResultView({ onShowDetail }: { onShowDetail: () => void }) {
 
                 <button
                     onClick={onShowDetail}
-                    className="text-xs text-gray-400 underline"
+                    className="text-xs text-gray-400 underline cursor-pointer"
                 >
                     Learn more about sizes
                 </button>
@@ -43,7 +43,7 @@ export function ResultView({ onShowDetail }: { onShowDetail: () => void }) {
 
             <div className="px-5 py-5 mt-auto">
                 <button
-                    className="w-full py-3 bg-black text-white text-xs rounded-full font-medium"
+                    className="w-full py-3 bg-black text-white text-xs rounded-full font-medium cursor-pointer"
                 >
                     Shop now — Size {recommendedSize}
                 </button>
